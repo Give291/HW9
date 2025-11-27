@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"E:/C++/HW9/Content/Map/HMainLevel.umap",
+				"E:/C++/HW9/Content/BluePrint/BP_HWGameModeBase.uasset",
+				"E:/C++/HW9/Content/BluePrint/BP_PlayerController.uasset",
+				"E:/C++/HW9/Content/UI/WBP_ChatInput.uasset",
+				"E:/C++/HW9/Content/UI/WBP_NotificationText.uasset",
+				"E:/C++/HW9/Content/UI/WBP_Chat.uasset"
+			]
+		}
+	]
+}
